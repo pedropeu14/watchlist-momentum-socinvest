@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T21:43:08Z",
+ "fetched_at": "2026-12-04T11:12:41Z",
  "source": "Yahoo Finance (EOD)",
  "assets": [
   {
@@ -25,7 +25,7 @@
    "file": "NDX.json",
    "currency": "USD",
    "last_date": "2026-12-03",
-   "last_close": 27610.9921875,
+   "last_close": 27610.990234375,
    "bar_count": 2513
   },
   {
@@ -38,7 +38,7 @@
    "file": "SOX.json",
    "currency": "USD",
    "last_date": "2026-12-03",
-   "last_close": 10002.2939453125,
+   "last_close": 10002.2900390625,
    "bar_count": 2513
   },
   {
@@ -51,9 +51,9 @@
    "available": true,
    "file": "SX7E.json",
    "currency": "EUR",
-   "last_date": "2026-12-03",
-   "last_close": 656.6699829101562,
-   "bar_count": 2512
+   "last_date": "2026-12-04",
+   "last_close": 657.1599731445312,
+   "bar_count": 2513
   },
   {
    "ticker": "S5ENRS",
@@ -352,12 +352,8 @@
    "group": "stock",
    "note": "BNT on NYSE is Brookfield Wealth Solutions (formerly Brookfield Reinsurance). If you meant BioNTech, that is BNTX.",
    "yahoo": "BNT",
-   "available": true,
-   "file": "BNT.json",
-   "currency": "USD",
-   "last_date": "2026-12-02",
-   "last_close": 43.04999923706055,
-   "bar_count": 1365
+   "available": false,
+   "reason": "BNT: only 1 usable bars"
   },
   {
    "ticker": "VRT",
@@ -1054,9 +1050,9 @@
    "available": true,
    "file": "005930.KS.json",
    "currency": "KRW",
-   "last_date": "2026-12-03",
-   "last_close": 201000.0,
-   "bar_count": 2446
+   "last_date": "2026-12-04",
+   "last_close": 188800.0,
+   "bar_count": 2447
   },
   {
    "ticker": "000660.KS",
@@ -1068,9 +1064,9 @@
    "available": true,
    "file": "000660.KS.json",
    "currency": "KRW",
-   "last_date": "2026-12-03",
-   "last_close": 1337000.0,
-   "bar_count": 2446
+   "last_date": "2026-12-04",
+   "last_close": 1253000.0,
+   "bar_count": 2447
   }
  ]
 }
