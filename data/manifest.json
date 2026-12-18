@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T02:41:58Z",
+ "fetched_at": "2026-12-18T01:40:44Z",
  "source": "Yahoo Finance (EOD)",
  "assets": [
   {
@@ -11,9 +11,9 @@
    "available": true,
    "file": "SPX.json",
    "currency": "USD",
-   "last_date": "2026-12-16",
-   "last_close": 6974.080078125,
-   "bar_count": 2512
+   "last_date": "2026-12-17",
+   "last_close": 7196.60009765625,
+   "bar_count": 2513
   },
   {
    "ticker": "NDX",
@@ -24,9 +24,9 @@
    "available": true,
    "file": "NDX.json",
    "currency": "USD",
-   "last_date": "2026-12-16",
-   "last_close": 26252.681640625,
-   "bar_count": 2512
+   "last_date": "2026-12-17",
+   "last_close": 27406.294921875,
+   "bar_count": 2513
   },
   {
    "ticker": "SOX",
@@ -37,9 +37,9 @@
    "available": true,
    "file": "SOX.json",
    "currency": "USD",
-   "last_date": "2026-12-16",
-   "last_close": 9369.9296875,
-   "bar_count": 2512
+   "last_date": "2026-12-17",
+   "last_close": 10180.0341796875,
+   "bar_count": 2513
   },
   {
    "ticker": "SX7E",
@@ -53,7 +53,7 @@
    "currency": "EUR",
    "last_date": "2026-12-16",
    "last_close": 629.030029296875,
-   "bar_count": 2512
+   "bar_count": 2511
   },
   {
    "ticker": "S5ENRS",
@@ -1050,9 +1050,9 @@
    "available": true,
    "file": "005930.KS.json",
    "currency": "KRW",
-   "last_date": "2026-12-17",
-   "last_close": 178300.0,
-   "bar_count": 2446
+   "last_date": "2026-12-18",
+   "last_close": 179100.0,
+   "bar_count": 2447
   },
   {
    "ticker": "000660.KS",
@@ -1064,9 +1064,9 @@
    "available": true,
    "file": "000660.KS.json",
    "currency": "KRW",
-   "last_date": "2026-12-17",
-   "last_close": 1227000.0,
-   "bar_count": 2446
+   "last_date": "2026-12-18",
+   "last_close": 1245000.0,
+   "bar_count": 2447
   }
  ]
 }
