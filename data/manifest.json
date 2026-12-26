@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T02:44:53Z",
+ "fetched_at": "2026-12-26T02:32:46Z",
  "source": "Yahoo Finance (EOD)",
  "assets": [
   {
@@ -25,7 +25,7 @@
    "file": "NDX.json",
    "currency": "USD",
    "last_date": "2026-12-24",
-   "last_close": 28003.51171875,
+   "last_close": 28003.509765625,
    "bar_count": 2513
   },
   {
@@ -38,7 +38,7 @@
    "file": "SOX.json",
    "currency": "USD",
    "last_date": "2026-12-24",
-   "last_close": 9743.2529296875,
+   "last_close": 9743.25,
    "bar_count": 2513
   },
   {
