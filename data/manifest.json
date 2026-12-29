@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T02:32:46Z",
+ "fetched_at": "2026-12-29T04:22:36Z",
  "source": "Yahoo Finance (EOD)",
  "assets": [
   {
@@ -11,9 +11,9 @@
    "available": true,
    "file": "SPX.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 7430.93017578125,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 7418.97021484375,
+   "bar_count": 2512
   },
   {
    "ticker": "NDX",
@@ -24,9 +24,9 @@
    "available": true,
    "file": "NDX.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 28003.509765625,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 27924.634765625,
+   "bar_count": 2512
   },
   {
    "ticker": "SOX",
@@ -37,9 +37,9 @@
    "available": true,
    "file": "SOX.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 9743.25,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 9825.07421875,
+   "bar_count": 2512
   },
   {
    "ticker": "SX7E",
@@ -51,9 +51,9 @@
    "available": true,
    "file": "SX7E.json",
    "currency": "EUR",
-   "last_date": "2026-12-24",
-   "last_close": 658.6099853515625,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 661.52001953125,
+   "bar_count": 2511
   },
   {
    "ticker": "S5ENRS",
@@ -74,9 +74,9 @@
    "available": true,
    "file": "AAPL.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 345.6700134277344,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 343.760009765625,
+   "bar_count": 2512
   },
   {
    "ticker": "MSFT",
@@ -87,9 +87,9 @@
    "available": true,
    "file": "MSFT.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 466.6300048828125,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 463.7300109863281,
+   "bar_count": 2512
   },
   {
    "ticker": "GOOGL",
@@ -100,9 +100,9 @@
    "available": true,
    "file": "GOOGL.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 292.9100036621094,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 290.1600036621094,
+   "bar_count": 2512
   },
   {
    "ticker": "NVDA",
@@ -113,9 +113,9 @@
    "available": true,
    "file": "NVDA.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 141.8300018310547,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 141.85000610351562,
+   "bar_count": 2512
   },
   {
    "ticker": "META",
@@ -126,9 +126,9 @@
    "available": true,
    "file": "META.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 736.8900146484375,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 729.1099853515625,
+   "bar_count": 2512
   },
   {
    "ticker": "NFLX",
@@ -139,9 +139,9 @@
    "available": true,
    "file": "NFLX.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 65.58999633789062,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 64.5999984741211,
+   "bar_count": 2512
   },
   {
    "ticker": "SPOT",
@@ -152,9 +152,9 @@
    "available": true,
    "file": "SPOT.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 621.5999755859375,
-   "bar_count": 2196
+   "last_date": "2026-12-28",
+   "last_close": 619.510009765625,
+   "bar_count": 2197
   },
   {
    "ticker": "ASML",
@@ -165,9 +165,9 @@
    "available": true,
    "file": "ASML.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 1344.5400390625,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 1402.1099853515625,
+   "bar_count": 2512
   },
   {
    "ticker": "TSM",
@@ -178,9 +178,9 @@
    "available": true,
    "file": "TSM.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 348.1099853515625,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 348.0299987792969,
+   "bar_count": 2512
   },
   {
    "ticker": "NOW",
@@ -191,9 +191,9 @@
    "available": true,
    "file": "NOW.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 80.26000213623047,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 79.62000274658203,
+   "bar_count": 2512
   },
   {
    "ticker": "AMZN",
@@ -204,9 +204,9 @@
    "available": true,
    "file": "AMZN.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 274.2099914550781,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 274.0400085449219,
+   "bar_count": 2512
   },
   {
    "ticker": "IBM",
@@ -217,9 +217,9 @@
    "available": true,
    "file": "IBM.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 284.5299987792969,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 281.7900085449219,
+   "bar_count": 2512
   },
   {
    "ticker": "MU",
@@ -230,9 +230,9 @@
    "available": true,
    "file": "MU.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 760.1900024414062,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 746.260009765625,
+   "bar_count": 2512
   },
   {
    "ticker": "VALE",
@@ -243,9 +243,9 @@
    "available": true,
    "file": "VALE.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 9.710000038146973,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 9.699999809265137,
+   "bar_count": 2512
   },
   {
    "ticker": "BRK/B",
@@ -256,9 +256,9 @@
    "available": true,
    "file": "BRK-B.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 587.8400268554688,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 589.1900024414062,
+   "bar_count": 2512
   },
   {
    "ticker": "LLY",
@@ -269,9 +269,9 @@
    "available": true,
    "file": "LLY.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 1349.81005859375,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 1346.239990234375,
+   "bar_count": 2512
   },
   {
    "ticker": "IRM",
@@ -282,9 +282,9 @@
    "available": true,
    "file": "IRM.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 115.55999755859375,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 115.87000274658203,
+   "bar_count": 2512
   },
   {
    "ticker": "JBL",
@@ -295,9 +295,9 @@
    "available": true,
    "file": "JBL.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 300.94000244140625,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 297.8999938964844,
+   "bar_count": 2512
   },
   {
    "ticker": "NU",
@@ -308,9 +308,9 @@
    "available": true,
    "file": "NU.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 13.40999984741211,
-   "bar_count": 1266
+   "last_date": "2026-12-28",
+   "last_close": 13.229999542236328,
+   "bar_count": 1267
   },
   {
    "ticker": "MELI",
@@ -321,9 +321,9 @@
    "available": true,
    "file": "MELI.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 1529.800048828125,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 1515.5899658203125,
+   "bar_count": 2512
   },
   {
    "ticker": "S5FINL",
@@ -365,9 +365,9 @@
    "available": true,
    "file": "VRT.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 185.5500030517578,
-   "bar_count": 2111
+   "last_date": "2026-12-28",
+   "last_close": 187.5800018310547,
+   "bar_count": 2112
   },
   {
    "ticker": "V",
@@ -379,9 +379,9 @@
    "available": true,
    "file": "V.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 447.4100036621094,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 447.0799865722656,
+   "bar_count": 2512
   },
   {
    "ticker": "MA",
@@ -393,9 +393,9 @@
    "available": true,
    "file": "MA.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 685.489990234375,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 682.010009765625,
+   "bar_count": 2512
   },
   {
    "ticker": "MCO",
@@ -407,9 +407,9 @@
    "available": true,
    "file": "MCO.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 485.5,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 486.1000061035156,
+   "bar_count": 2512
   },
   {
    "ticker": "UBER",
@@ -421,9 +421,9 @@
    "available": true,
    "file": "UBER.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 61.66999816894531,
-   "bar_count": 1918
+   "last_date": "2026-12-28",
+   "last_close": 60.86000061035156,
+   "bar_count": 1919
   },
   {
    "ticker": "FERG",
@@ -435,9 +435,9 @@
    "available": true,
    "file": "FERG.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 241.88999938964844,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 243.02000427246094,
+   "bar_count": 2512
   },
   {
    "ticker": "GE",
@@ -449,9 +449,9 @@
    "available": true,
    "file": "GE.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 360.1199951171875,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 359.2300109863281,
+   "bar_count": 2512
   },
   {
    "ticker": "QSR",
@@ -463,9 +463,9 @@
    "available": true,
    "file": "QSR.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 80.37000274658203,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 79.73999786376953,
+   "bar_count": 2512
   },
   {
    "ticker": "APP",
@@ -477,9 +477,9 @@
    "available": true,
    "file": "APP.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 505.6499938964844,
-   "bar_count": 1432
+   "last_date": "2026-12-28",
+   "last_close": 499.05999755859375,
+   "bar_count": 1433
   },
   {
    "ticker": "AVGO",
@@ -491,9 +491,9 @@
    "available": true,
    "file": "AVGO.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 398.3800048828125,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 404.1199951171875,
+   "bar_count": 2512
   },
   {
    "ticker": "CIEN",
@@ -505,9 +505,9 @@
    "available": true,
    "file": "CIEN.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 267.3500061035156,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 266.30999755859375,
+   "bar_count": 2512
   },
   {
    "ticker": "LRCX",
@@ -519,9 +519,9 @@
    "available": true,
    "file": "LRCX.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 179.0500030517578,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 185.92999267578125,
+   "bar_count": 2512
   },
   {
    "ticker": "CRM",
@@ -533,9 +533,9 @@
    "available": true,
    "file": "CRM.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 156.6699981689453,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 156.02999877929688,
+   "bar_count": 2512
   },
   {
    "ticker": "DIS",
@@ -547,9 +547,9 @@
    "available": true,
    "file": "DIS.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 136.27000427246094,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 135.3000030517578,
+   "bar_count": 2512
   },
   {
    "ticker": "AXP",
@@ -561,9 +561,9 @@
    "available": true,
    "file": "AXP.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 306.6600036621094,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 306.8599853515625,
+   "bar_count": 2512
   },
   {
    "ticker": "KHC",
@@ -575,9 +575,9 @@
    "available": true,
    "file": "KHC.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 24.56999969482422,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 24.610000610351562,
+   "bar_count": 2512
   },
   {
    "ticker": "SPGI",
@@ -589,9 +589,9 @@
    "available": true,
    "file": "SPGI.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 470.1499938964844,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 470.6000061035156,
+   "bar_count": 2512
   },
   {
    "ticker": "BAM",
@@ -603,9 +603,9 @@
    "available": true,
    "file": "BAM.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 52.349998474121094,
-   "bar_count": 1020
+   "last_date": "2026-12-28",
+   "last_close": 52.40999984741211,
+   "bar_count": 1021
   },
   {
    "ticker": "COF",
@@ -617,9 +617,9 @@
    "available": true,
    "file": "COF.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 171.8800048828125,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 171.3300018310547,
+   "bar_count": 2512
   },
   {
    "ticker": "CRS",
@@ -631,9 +631,9 @@
    "available": true,
    "file": "CRS.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 329.2900085449219,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 326.8800048828125,
+   "bar_count": 2512
   },
   {
    "ticker": "VST",
@@ -645,9 +645,9 @@
    "available": true,
    "file": "VST.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 148.74000549316406,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 147.99000549316406,
+   "bar_count": 2512
   },
   {
    "ticker": "CPNG",
@@ -659,9 +659,9 @@
    "available": true,
    "file": "CPNG.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 18.440000534057617,
-   "bar_count": 1456
+   "last_date": "2026-12-28",
+   "last_close": 18.309999465942383,
+   "bar_count": 1457
   },
   {
    "ticker": "TDG",
@@ -673,9 +673,9 @@
    "available": true,
    "file": "TDG.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 1298.2900390625,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 1304.18994140625,
+   "bar_count": 2512
   },
   {
    "ticker": "GLW",
@@ -687,9 +687,9 @@
    "available": true,
    "file": "GLW.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 107.11000061035156,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 107.06999969482422,
+   "bar_count": 2512
   },
   {
    "ticker": "AMAT",
@@ -701,9 +701,9 @@
    "available": true,
    "file": "AMAT.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 297.5199890136719,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 303.989990234375,
+   "bar_count": 2512
   },
   {
    "ticker": "KKR",
@@ -715,9 +715,9 @@
    "available": true,
    "file": "KKR.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 94.18000030517578,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 93.94000244140625,
+   "bar_count": 2512
   },
   {
    "ticker": "LYV",
@@ -729,9 +729,9 @@
    "available": true,
    "file": "LYV.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 197.5,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 195.3300018310547,
+   "bar_count": 2512
   },
   {
    "ticker": "MDLN",
@@ -743,9 +743,9 @@
    "available": true,
    "file": "MDLN.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 42.099998474121094,
-   "bar_count": 257
+   "last_date": "2026-12-28",
+   "last_close": 42.04999923706055,
+   "bar_count": 258
   },
   {
    "ticker": "LLYVA",
@@ -757,9 +757,9 @@
    "available": true,
    "file": "LLYVA.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 114.25,
-   "bar_count": 852
+   "last_date": "2026-12-28",
+   "last_close": 113.01000213623047,
+   "bar_count": 853
   },
   {
    "ticker": "ECHO",
@@ -771,9 +771,9 @@
    "available": true,
    "file": "ECHO.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 102.88999938964844,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 99.91999816894531,
+   "bar_count": 2512
   },
   {
    "ticker": "COHR",
@@ -785,9 +785,9 @@
    "available": true,
    "file": "COHR.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 257.3999938964844,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 252.0,
+   "bar_count": 2512
   },
   {
    "ticker": "RBLX",
@@ -799,9 +799,9 @@
    "available": true,
    "file": "RBLX.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 77.61000061035156,
-   "bar_count": 1457
+   "last_date": "2026-12-28",
+   "last_close": 78.4800033569336,
+   "bar_count": 1458
   },
   {
    "ticker": "PDD",
@@ -813,9 +813,9 @@
    "available": true,
    "file": "PDD.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 90.12999725341797,
-   "bar_count": 2116
+   "last_date": "2026-12-28",
+   "last_close": 89.33999633789062,
+   "bar_count": 2117
   },
   {
    "ticker": "WDC",
@@ -827,9 +827,9 @@
    "available": true,
    "file": "WDC.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 359.7699890136719,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 358.4700012207031,
+   "bar_count": 2512
   },
   {
    "ticker": "MDB",
@@ -841,9 +841,9 @@
    "available": true,
    "file": "MDB.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 282.1099853515625,
-   "bar_count": 2308
+   "last_date": "2026-12-28",
+   "last_close": 282.1400146484375,
+   "bar_count": 2309
   },
   {
    "ticker": "SNOW",
@@ -855,9 +855,9 @@
    "available": true,
    "file": "SNOW.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 298.45001220703125,
-   "bar_count": 1577
+   "last_date": "2026-12-28",
+   "last_close": 302.30999755859375,
+   "bar_count": 1578
   },
   {
    "ticker": "UNP",
@@ -869,9 +869,9 @@
    "available": true,
    "file": "UNP.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 290.1000061035156,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 292.9200134277344,
+   "bar_count": 2512
   },
   {
    "ticker": "CSGP",
@@ -883,9 +883,9 @@
    "available": true,
    "file": "CSGP.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 32.15999984741211,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 31.84000015258789,
+   "bar_count": 2512
   },
   {
    "ticker": "TWLO",
@@ -897,9 +897,9 @@
    "available": true,
    "file": "TWLO.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 176.22000122070312,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 174.22999572753906,
+   "bar_count": 2512
   },
   {
    "ticker": "DKS",
@@ -911,9 +911,9 @@
    "available": true,
    "file": "DKS.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 127.2300033569336,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 125.56999969482422,
+   "bar_count": 2512
   },
   {
    "ticker": "NCLH",
@@ -925,9 +925,9 @@
    "available": true,
    "file": "NCLH.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 18.450000762939453,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 17.899999618530273,
+   "bar_count": 2512
   },
   {
    "ticker": "CPRT",
@@ -939,9 +939,9 @@
    "available": true,
    "file": "CPRT.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 34.13999938964844,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 33.959999084472656,
+   "bar_count": 2512
   },
   {
    "ticker": "LION",
@@ -953,9 +953,9 @@
    "available": true,
    "file": "LION.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 13.34000015258789,
-   "bar_count": 1211
+   "last_date": "2026-12-28",
+   "last_close": 13.319999694824219,
+   "bar_count": 1212
   },
   {
    "ticker": "DHR",
@@ -967,9 +967,9 @@
    "available": true,
    "file": "DHR.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 239.49000549316406,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 239.10000610351562,
+   "bar_count": 2512
   },
   {
    "ticker": "AMD",
@@ -981,9 +981,9 @@
    "available": true,
    "file": "AMD.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 481.1000061035156,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 484.1300048828125,
+   "bar_count": 2512
   },
   {
    "ticker": "FUN",
@@ -995,9 +995,9 @@
    "available": true,
    "file": "FUN.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 9.579999923706055,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 9.569999694824219,
+   "bar_count": 2512
   },
   {
    "ticker": "AKAM",
@@ -1009,9 +1009,9 @@
    "available": true,
    "file": "AKAM.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 118.58999633789062,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 117.29000091552734,
+   "bar_count": 2512
   },
   {
    "ticker": "INTC",
@@ -1023,9 +1023,9 @@
    "available": true,
    "file": "INTC.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 57.06999969482422,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 58.439998626708984,
+   "bar_count": 2512
   },
   {
    "ticker": "ORCL",
@@ -1036,9 +1036,9 @@
    "available": true,
    "file": "ORCL.json",
    "currency": "USD",
-   "last_date": "2026-12-24",
-   "last_close": 120.04000091552734,
-   "bar_count": 2513
+   "last_date": "2026-12-28",
+   "last_close": 117.70999908447266,
+   "bar_count": 2512
   },
   {
    "ticker": "005930.KS",
@@ -1050,9 +1050,9 @@
    "available": true,
    "file": "005930.KS.json",
    "currency": "KRW",
-   "last_date": "2026-12-24",
-   "last_close": 183700.0,
-   "bar_count": 2446
+   "last_date": "2026-12-29",
+   "last_close": 180400.0,
+   "bar_count": 2445
   },
   {
    "ticker": "000660.KS",
@@ -1064,9 +1064,9 @@
    "available": true,
    "file": "000660.KS.json",
    "currency": "KRW",
-   "last_date": "2026-12-24",
-   "last_close": 1178000.0,
-   "bar_count": 2446
+   "last_date": "2026-12-29",
+   "last_close": 1164000.0,
+   "bar_count": 2445
   }
  ]
 }
